@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faria Intekhab · Fashion Designer</title>
+  <!-- Google Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="">
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#software">Software</a>
+        <a href="#contact">Contact</a>
+        <!-- <a class="behance" href="#" target="_blank"><i class="fab fa-behance"></i></a>
+        <a href="#" id="downloadCV" class="cv-btn">Download CV</a> -->
+      </nav>
+      <button class="menu-toggle" aria-label="menu" id="menuToggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-profile">
+          <!-- profile image placeholder: fashion icon / avatar -->
+          <img src="images/profile.jpg" class="profile-img" />
+        </div>
+        <h1>Faria Intekhab</h1>
+        <h2>Aspiring Fashion Designer</h2>
+        <p>BS Fashion Design · Jinnah University for Women (2026)</p>
+        <div class="cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="#contact" class="btn ghost">Hire Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-inner">
+          <div class="about-img">
+            <img src="images/about.jpg">
+          </div>
+          <div class="about-text">
+            <p><strong>Faria Intekhab</strong> — Motivated and creative Fashion Designing student (BS, expected 2026) at Jinnah University for Women, with a strong foundation in fashion illustration, garment construction, and trend research. Skilled in translating concepts into sketches, technical drawings, and prototypes through academic design projects.</p>
+            <p>Proficient in Adobe Photoshop and Illustrator, with hands-on experience in draping, sewing, and pattern making. Eager to bring creativity, attention to detail, and strong teamwork to an internship in the fashion industry.</p>
+            <ul>
+              <li>Fashion Illustration</li>
+              <li>Draping & Sewing</li>
+              <li>Trend Forecasting</li>
+              <li>Adobe Suite</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-cards">
+          <div class="education-card">
+            <div class="education-icon"><i class="fas fa-graduation-cap"></i></div>
+            <h3>BS in Fashion Designing</h3>
+            <h4>Jinnah University for Women</h4>
+            <p>Expected 2026 · Specialized coursework in fashion illustration, garment construction, and textile design.</p>
+          </div>
+          <div class="education-card">
+            <div class="education-icon"><i class="fas fa-certificate"></i></div>
+            <h3>Intermediate (Commerce)</h3>
+            <h4>Government College for Women, Saudabad</h4>
+            <p>Foundation in business & creative disciplines, with a focus on design thinking and visual communication.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Behance style) -->
+    <!-- <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-inner">
+          <div class="projects-text">
+            <p>Explore my academic design projects — from mood boards to final garment prototypes.</p>
+          </div>
+          <div class="behance-thumbnail">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='300' viewBox='0 0 700 300'%3E%3Crect width='700' height='300' fill='%23e8dfd8'/%3E%3Ctext x='200' y='160' font-size='44' fill='%235a4a3a' font-family='Inter'%3EFashion Collection %3C/text%3E%3C/svg%3E" alt="project thumbnail" />
+          </div>
+          <a href="#" class="behance-link" target="_blank">View on Behance <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section> -->
+
+
+     
+  <section id="projects" class="projects-section">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-subtitle">PORTFOLIO</span>
+                <h1>My Projects</h1>
+                <p>
+                    Explore my creative work and discover each project in detail.
+                </p>
+            </div>
+
+            <!-- Dynamic Project Area -->
+            <div id="projectApp">
+
+                <!-- Navigation -->
+                <div class="project-navigation">
+                    <button id="backButton" class="back-btn">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Back
+                    </button>
+
+                    <div id="breadcrumb" class="breadcrumb">
+                        <span>My Projects</span>
+                    </div>
+                </div>
+
+                <!-- Project Title -->
+                <div class="project-header">
+                    <h2 id="projectTitle">My Projects</h2>
+                    <p id="projectDescription">
+                        Select a project to explore.
+                    </p>
+                </div>
+
+                <!-- Cards -->
+                <div id="projectGrid" class="project-grid"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+  
+
+    <!-- EXPERTISE -->
+    <section id="expertise" class="expertise">
+      <div class="container">
+        <h2 class="section-title">Professional Expertise</h2>
+        <p style="text-align:center;margin-bottom:40px;max-width:700px;margin-left:auto;margin-right:auto;color:#4a4a5a;">Key areas of specialization and creative focus</p>
+        <div class="expertise-grid">
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-pen-fancy"></i></div><h3>Fashion Illustration</h3><p>Sketching & digital illustration for editorial and design concepts.</p></div>
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-cut"></i></div><h3>Draping & Sewing</h3><p>Hands-on garment construction and pattern making.</p></div>
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-chart-line"></i></div><h3>Trend Research</h3><p>Forecasting and mood/trend board development.</p></div>
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-palette"></i></div><h3>Textile Design</h3><p>Exploring surface, color, and material innovation.</p></div>
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-camera"></i></div><h3>Fashion Styling</h3><p>Creative direction and visual storytelling.</p></div>
+          <div class="expertise-card"><div class="expertise-icon"><i class="fas fa-robot"></i></div><h3>Digital Tools</h3><p>Adobe Photoshop, Illustrator, and design software.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOFTWARE SKILLS -->
+    <section id="software" class="software">
+  <div class="container">
+    <h2 class="section-title">Software Skills</h2>
+
+    <div class="software-grid">
+
+      <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/photoshop.png" alt="Photoshop">
+        </div>
+        <p>Adobe Photoshop</p>
+      </div>
+
+      <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/illustrator.png" alt="Illustrator">
+        </div>
+        <p>Adobe Illustrator</p>
+      </div>
+
+      <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/wilcom.png" alt="Wilcom">
+        </div>
+        <p>Wilcom</p>
+      </div>
+
+      <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/msoffice.png" alt="Excel">
+        </div>
+        <p>MS Office</p>
+      </div>
+
+      <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/canva.webp" alt="Word">
+        </div>
+        <p>Canva</p>
+      </div>
+
+       <div class="software-item">
+        <div class="software-icon">
+          <img src="images/software/ai.webp" alt="Word">
+        </div>
+        <p>Ai Tools</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+    <div class="container">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-grid">
+
+            <!-- PHONE / WHATSAPP -->
+            <a
+                href="https://wa.me/923130275308"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card"
+                style="text-decoration:none;color:inherit;"
+            >
+                <div class="contact-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+
+                <h3>WhatsApp</h3>
+
+                <p>0313-0275308</p>
+            </a>
+
+
+            <!-- EMAIL -->
+            <a
+                href="mailto:intikhabfaria@gmail.com"
+                class="contact-card"
+                style="text-decoration:none;color:inherit;"
+            >
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+
+                <h3>Email</h3>
+
+                <p>intikhabfaria@gmail.com</p>
+            </a>
+
+
+            <!-- INSTAGRAM -->
+            <a
+                href="https://www.instagram.com/fariaintekhab09/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card"
+                style="text-decoration:none;color:inherit;"
+            >
+                <div class="contact-icon">
+                    <i class="fab fa-instagram"></i>
+                </div>
+
+                <h3>Instagram</h3>
+
+                <p>@fariaintekhab09</p>
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <form id="contactForm" class="contact-form">
+
+            <div class="row">
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Your name"
+                    required
+                />
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Email"
+                    required
+                />
+
+            </div>
+
+
+            <textarea
+                id="contactMessage"
+                placeholder="Message"
+                rows="4"
+                required
+            ></textarea>
+
+
+            <div class="row actions">
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    <i class="fab fa-whatsapp"></i>
+                    Send Message
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Faria Intekhab · All rights reserved.</p>
+
+      <p>✨ Crafted with passion by Basil Khan Rohela</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  
+</body>
+</html>
