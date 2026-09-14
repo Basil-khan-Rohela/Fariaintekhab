@@ -100,7 +100,15 @@ const projects = {
                 "images/Mood_Board/mood_board5.jpeg",
                 "images/Mood_Board/mood_board6.jpeg",
                 "images/Mood_Board/mood_board7.jpeg",
-                "images/Mood_Board/mood_board8.jpeg"
+                "images/Mood_Board/mood_board8.jpeg",
+                "images/Mood_Board/mood_board9.jpeg",
+                "images/Mood_Board/mood_board10.jpeg",
+                "images/Mood_Board/mood_board11.jpeg",
+                "images/Mood_Board/mood_board12.jpeg",
+                "images/Mood_Board/mood_board13.jpeg",
+                "images/Mood_Board/mood_board14.jpeg",
+                "images/Mood_Board/mood_board15.jpeg",
+                "images/Mood_Board/mood_board16.jpeg",
             ]
         },
 
@@ -116,6 +124,9 @@ const projects = {
                 "images/Digital_Illustration/Digital3.jpeg",
                 "images/Digital_Illustration/Digital4.jpeg",
                 "images/Digital_Illustration/Digital5.jpeg",
+                "images/Digital_Illustration/Digital6.jpeg",
+                "images/Digital_Illustration/Digital7.jpeg",
+                "images/Digital_Illustration/Digital8.jpeg",
             ]
         },
 
@@ -205,7 +216,7 @@ const projects = {
                 "images/Sugar_Skull/maxican4.jpeg",
                 "images/Sugar_Skull/maxican5.jpeg",
                 "images/Sugar_Skull/maxican6.jpeg",
-                "images/Sugar_Skull/maxican7.jpeg"
+                // "images/Sugar_Skull/maxican7.jpeg"
             ]
         }
 
